@@ -54,7 +54,7 @@
   <img src="https://github.com/mosaba7i/badges/blob/main/badges/insc.png" width="120"/>
 </a>
 
-<a href="https://play.google.com/store/apps/details?id=com.sayitlater">
+<a href="https://github.com/mosaba7i/say-it-later">
   <img src="https://raw.githubusercontent.com/mosaba7i/mosaba7i/main/badges/say-it-later-lozenge-v2.png" width="120" alt="Say It Later App"/>
 </a>
 </div>
