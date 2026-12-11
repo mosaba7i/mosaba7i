@@ -8,6 +8,16 @@
 </p>
 <p align="center">━━━━━━━ ✦ ━━━━━━━</p>
 
+## Published App
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.sayitlater">
+    <img src="https://raw.githubusercontent.com/mosaba7i/mosaba7i/main/badges/say-it-later-app.png" width="380" alt="Say It Later App — voice reminders on Google Play" />
+  </a>
+</p>
+
+<p align="center">━━━━━━━ ✦ ━━━━━━━</p>
+
 ## Completed Projects
 
 <div align="center">
