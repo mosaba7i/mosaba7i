@@ -55,7 +55,7 @@
 </a>
 
 <a href="https://play.google.com/store/apps/details?id=com.sayitlater">
-  <img src="https://raw.githubusercontent.com/mosaba7i/mosaba7i/main/badges/say-it-later-app.png" width="120" alt="Say It Later App"/>
+  <img src="https://raw.githubusercontent.com/mosaba7i/mosaba7i/main/badges/say-it-later-badge.png" width="120" alt="Say It Later App"/>
 </a>
 </div>
 
